@@ -1,6 +1,6 @@
 {% set python_min = "3.11" %}
 {% set name = "cleopatra" %}
-{% set version = "0.46.1" %}
+{% set version = "0.47.0" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/serapeum-org/cleopatra/archive/{{ version }}.tar.gz
-  sha256: 8658a129d5d851a2455316986f445c30641d24cc10a874d7d47e5b9432219df8
+  sha256: b7f8db92533de0881a448d7cf8d3b596582b48126554888d6c859b978183a3b5
 
 build:
   number: 0
